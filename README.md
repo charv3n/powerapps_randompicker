@@ -17,9 +17,13 @@ The app allows users to add a list of names or items and randomly select one or 
 - Display of selected results
 
 ## Demo
-A short demo video of the Canvas App is available here:
 
-- 📽️ [Watch the demo video](RandomPicker%20Demo.mp4)
+![Random Picker Canvas App Demo](RandomPicker_Demo.gif)
+
+> Note: The demo above is **sped up to 2×** for preview purposes.
+
+A full-length demo video is also available here:
+- 📽️ [Watch the full demo video](RandomPicker%20Demo.mp4)
 
 ## How to Use
 1. Download the ZIP file from this repository.
