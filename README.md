@@ -18,7 +18,7 @@ The app allows users to add a list of names or items and randomly select one or 
 
 ## Demo
 
-![Random Picker Canvas App Demo](RandomPicker_Demo.gif)
+![Random Picker Canvas App Demo](RandomPicker%20Demo.gif)
 
 > Note: The demo above is **sped up to 2×** for preview purposes.
 
